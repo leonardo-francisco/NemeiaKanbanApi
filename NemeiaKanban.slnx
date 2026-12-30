@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Nemeia.Kanban.API/Nemeia.Kanban.API.csproj" />
+    <Project Path="Nemeia.Kanban.Application/Nemeia.Kanban.Application.csproj" />
+    <Project Path="Nemeia.Kanban.Domain/Nemeia.Kanban.Domain.csproj" />
+    <Project Path="Nemeia.Kanban.Infrastructure/Nemeia.Kanban.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
